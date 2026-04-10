@@ -1,0 +1,2 @@
+sense-hat>=2.2.0
+sense-emu>=1.2.0
